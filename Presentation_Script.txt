@@ -1,0 +1,24 @@
+5–7 minute demonstration
+
+Project objectives
+Compare fictional game performance across platforms, genres and release years. Enable users to explore data without reading a large spreadsheet.
+
+Dataset and preparation
+240 synthetic records: six release years (2020–2025), four platforms, five genres and two fictional releases per combination. Each record contains title, publisher, year, platform, genre, rating out of 10 and sales in millions of units. A seeded generator creates consistent records. The CSV and embedded JavaScript data contain the same values.
+
+Calculations and visualizations
+Total sales is the sum of filtered sales. Average rating is the arithmetic mean of filtered ratings. Top platform and genre are selected by summed sales. Bar charts compare platforms; line charts compare release-year cohorts; doughnut charts show genre sales share; scatter plots compare ratings and sales.
+
+Technical implementation
+HTML provides semantic structure, CSS provides responsive grid layout, JavaScript filters records and recalculates indicators, and Chart.js renders charts. The dataset is embedded in the HTML for convenient local use. CSV export creates a file from the filtered records. Chart.js requires internet access.
+
+Findings
+The 240 fictional releases total 399.60 million units. Average rating is 7.44/10. Xbox leads platform sales and Action leads genre sales in this sample.
+
+Limitations and testing
+All titles, publishers, ratings and sales are fictional. Sales are assigned to release-year cohorts, not annual transaction totals. The generator intentionally links ratings and sales, so the scatter plot cannot establish a real-world relationship. Test each filter, CSV export, mobile layout and chart rendering before submission. GitHub Pages deployment is pending.
+
+Conclusion
+GameScope demonstrates data preparation, aggregation, visual communication and interactive web development. A future version could replace the synthetic records with licensed or public real-world data.
+
+Live demo: select PC, then RPG, then 2025. Explain the updated cards and charts. Reset filters and export CSV. Allow about 90 seconds for the demonstration.
